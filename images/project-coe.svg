@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240">
+  <rect width="400" height="240" fill="#0f172a"/>
+  <circle cx="200" cy="110" r="26" fill="none" stroke="#a78bfa" stroke-width="3"/>
+  <circle cx="120" cy="160" r="18" fill="none" stroke="#67e8f9" stroke-width="3"/>
+  <circle cx="280" cy="160" r="18" fill="none" stroke="#67e8f9" stroke-width="3"/>
+  <circle cx="200" cy="180" r="18" fill="none" stroke="#67e8f9" stroke-width="3"/>
+  <line x1="200" y1="136" x2="120" y2="145" stroke="#a78bfa" stroke-width="2"/>
+  <line x1="200" y1="136" x2="280" y2="145" stroke="#a78bfa" stroke-width="2"/>
+  <line x1="200" y1="136" x2="200" y2="163" stroke="#a78bfa" stroke-width="2"/>
+  <text x="200" y="215" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="600" fill="#e2e8f0" text-anchor="middle">Enterprise AI Center of Excellence</text>
+</svg>

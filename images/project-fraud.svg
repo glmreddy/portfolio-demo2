@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240">
+  <rect width="400" height="240" fill="#0f172a"/>
+  <polyline points="60,170 120,140 160,180 210,90 260,130 340,60" fill="none" stroke="#f59e0b" stroke-width="4"/>
+  <circle cx="210" cy="90" r="7" fill="#f59e0b"/>
+  <circle cx="340" cy="60" r="7" fill="#ef4444"/>
+  <line x1="60" y1="190" x2="360" y2="190" stroke="#334155" stroke-width="2"/>
+  <text x="200" y="215" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="600" fill="#e2e8f0" text-anchor="middle">Real-Time Fraud Detection</text>
+</svg>

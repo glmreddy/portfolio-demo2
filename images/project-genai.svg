@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" width="400" height="240">
+  <rect width="400" height="240" fill="#0f172a"/>
+  <rect width="400" height="240" fill="url(#g1)" opacity="0.35"/>
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <circle cx="90" cy="120" r="40" fill="none" stroke="#22d3ee" stroke-width="3"/>
+  <circle cx="200" cy="80" r="24" fill="none" stroke="#67e8f9" stroke-width="3"/>
+  <circle cx="300" cy="150" r="34" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <line x1="90" y1="120" x2="200" y2="80" stroke="#67e8f9" stroke-width="2"/>
+  <line x1="200" y1="80" x2="300" y2="150" stroke="#2563eb" stroke-width="2"/>
+  <line x1="90" y1="120" x2="300" y2="150" stroke="#22d3ee" stroke-width="2" opacity="0.6"/>
+  <text x="200" y="210" font-family="'Segoe UI', Arial, sans-serif" font-size="20" font-weight="600" fill="#e2e8f0" text-anchor="middle">GenAI Knowledge Assistant</text>
+</svg>
